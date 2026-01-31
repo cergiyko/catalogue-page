@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+.search-input {
+    padding: 5px;
+    width: 200px;
+}
+
+.main {
+    display: flex;
+}
+
+.filters {
+    width: 200px;
+    padding: 15px;
+    background: #f4f4f4;
+}
+
+.filter-btn {
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.catalogue {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.add-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: #222;
+    color: white;
+}

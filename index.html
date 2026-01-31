@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electronics Catalogue</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo">ElectroShop</h1>
+
+    <input type="text"
+           class="search-input"
+           placeholder="Search products..."
+           id="searchInput">
+
+    <div class="cart">
+        Cart: <span id="cartCount">0</span>
+    </div>
+</header>
+
+<main class="main">
+    <aside class="filters">
+        <button class="filter-btn" data-category="all">All</button>
+        <button class="filter-btn" data-category="phone">Phones</button>
+        <button class="filter-btn" data-category="laptop">Laptops</button>
+    </aside>
+
+    <section class="catalogue" id="catalogue">
+        <article class="product-card" data-category="phone">
+            <h3 class="product-title">iPhone 14</h3>
+            <p class="product-price">$999</p>
+            <button class="add-btn">Add to cart</button>
+        </article>
+
+        <article class="product-card" data-category="laptop">
+            <h3 class="product-title">MacBook Pro</h3>
+            <p class="product-price">$1999</p>
+            <button class="add-btn">Add to cart</button>
+        </article>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 ElectroShop</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
